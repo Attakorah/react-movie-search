@@ -66,6 +66,10 @@ react-movie-search/
 ├── vite.config.js
 └── README.md
 
+## Live Demo
+
+https://attakorah.github.io/react-movie-search/
+
 Components
 Header
 
