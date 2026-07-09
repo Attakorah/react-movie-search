@@ -1,16 +1,143 @@
-# React + Vite
+# React Movie Search App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A movie search application built with React and Vite.
 
-Currently, two official plugins are available:
+This project uses the OMDb API to search for movies and display movie results including titles, release years, types, and poster images.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+It is part of my journey toward becoming a Full-Stack AI Developer and helped me practice API fetching, React state management, loading states, error handling, and rendering external data.
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Search for movies by title
+- Fetch movie data from the OMDb API
+- Display movie posters
+- Display movie title, year, and type
+- Loading state while searching
+- Error message when no movie is found
+- Empty state for no results
+- Responsive movie grid layout
+- Environment variable for API key
 
-## Expanding the ESLint configuration
+## Technologies Used
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React
+- Vite
+- JavaScript
+- CSS
+- OMDb API
+- Git
+- GitHub
+
+## React Concepts Practiced
+
+- Components
+- Props
+- `useState`
+- Controlled inputs
+- Form handling
+- Event handling
+- API fetching with `fetch()`
+- Async/await
+- Loading states
+- Error states
+- Rendering lists with `.map()`
+- Conditional rendering
+- Environment variables in Vite
+
+## Project Structure
+
+```text
+react-movie-search/
+├── public/
+├── src/
+│   ├── components/
+│   │   ├── Header.jsx
+│   │   ├── SearchBar.jsx
+│   │   ├── MovieList.jsx
+│   │   └── MovieCard.jsx
+│   ├── App.jsx
+│   ├── App.css
+│   ├── index.css
+│   └── main.jsx
+├── .env
+├── .gitignore
+├── index.html
+├── package.json
+├── vite.config.js
+└── README.md
+
+Components
+Header
+
+Displays the app title and description.
+
+SearchBar
+
+Handles the search input and submits the movie search request.
+
+MovieList
+
+Displays all movie results or an empty state if no movies are found.
+
+MovieCard
+
+Displays a single movie poster, title, year, and type.
+
+Environment Variables
+
+This project uses an OMDb API key stored in a .env file.
+
+Create a .env file in the project root:
+
+VITE_OMDB_API_KEY=your_api_key_here
+
+Do not commit your .env file to GitHub.
+
+Make sure .gitignore contains:
+
+.env
+Installation and Setup
+
+Clone the repository:
+
+git clone https://github.com/Attakorah/react-movie-search.git
+
+Go into the project folder:
+
+cd react-movie-search
+
+Install dependencies:
+
+npm install
+
+Create your .env file and add your OMDb API key:
+
+VITE_OMDB_API_KEY=your_api_key_here
+
+Run the development server:
+
+npm run dev
+
+Then open the local URL shown in your terminal, usually:
+
+http://localhost:5173/
+Build for Production
+npm run build
+API Used
+
+This project uses the OMDb API.
+
+Example search endpoint:
+
+https://www.omdbapi.com/?apikey=YOUR_API_KEY&s=batman
+Author
+
+Attakorah Emmanuel
+
+Computer Science student at the University of Energy and Natural Resources.
+
+Goal: To become a Full-Stack AI Developer building AI-powered web, mobile, and AI-integrated applications.
+
+Status
+
+Completed ✅
